@@ -1,5 +1,16 @@
 [
   {
+    "name": "auto-browser",
+    "full_name": "talpadeavi03/auto-browser",
+    "description": "Anti-Detect Job RPA Suite & MCP Server for Naukri and LinkedIn",
+    "html_url": "https://github.com/talpadeavi03/auto-browser",
+    "stars": 2,
+    "language": "Python",
+    "topics": [],
+    "readme_summary": "# \ud83d\ude80 Auto-Browser 2.0 & Aether CareerOS\n### Autonomous Multi-Platform Recruitment Operating System \u2022 100% Free Cloud Architecture \u2022 Powered by FastMCP & SLM Engine v2\n[![CI/CD 24/7 Cloud Automation](https://github.com/talpadeavi03/auto-browser/actions/workflows/job-automation.yml/badge.svg?branch=2.0)](https://github.com/talpadeavi03/auto-browser/actions)\n[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)\n[![Playwright Stealth](https://img.shields.io/badge/Browser-Playwright%20Stealth-2EAD33.svg?logo=playwright&logoColor=white)](https://playwright.dev/)\n[![Compute Cost](https://img.shields.io/badge/Cloud%20Compute-%240.00%20(100%25%20Free)-success.svg)](#-zero-cost-free-cloud-infrastructure)\n[![Protocol](https://img.shields.io/badge/Protocol-FastMCP%20JSON--RPC-00C7B7.svg)](#-fastmcp-server-architecture)\n[![Dataset](https://img.shields.io/badge/Continuous%20Dataset-386%2B%20Verified%20Q%26A-orange.svg)](#-continuous-mlops--slm-flywheel)\n[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/talpadeavi03/auto-browser/blob/2.0/notebooks/train_colab.ipynb)\n**Auto-Browser 2.0** is an enterprise-grade autonomous recruitment operating system running **100% in the cloud on free-tier infrastructure ($0.00 compute spend)**. It discovers jobs across 9 platforms, monitors incoming recruiter emails via Gmail, analyzes requirements using semantic cross-enco",
+    "key_technologies": []
+  },
+  {
     "name": "RAG-auto-apply",
     "full_name": "talpadeavi03/RAG-auto-apply",
     "description": "",
@@ -19,17 +30,6 @@
     "language": "Python",
     "topics": [],
     "readme_summary": "# \u26a1 AetherApply \u2014 Autonomous Job Discovery & Auto-Applier Platform\n[![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)\n[![Playwright](https://img.shields.io/badge/Playwright-Chromium-green.svg)](https://playwright.dev/)\n[![Gemini MCP](https://img.shields.io/badge/AI-Google%20Gemini%202.5-orange.svg)](https://ai.google.dev/)\n[![GitHub Actions](https://img.shields.io/badge/CI%2FCD-Automated%204h%20Cron-purple.svg)](https://github.com/features/actions)\n[![Discord Alerts](https://img.shields.io/badge/Discord-Realtime%20Radar-5865F2.svg)](https://discord.com/)\n**AetherApply** is an autonomous, cloud-native job search, intelligent matching, and auto-application platform. It is engineered to run unattended in the cloud via **GitHub Actions every 4 hours** (or locally on your workstation).\nIt parses alert emails and active job portals, extracts deep requirements from job descriptions, scores opportunities against your master resume using semantic NLP, fills out custom application questions using **Gemini Model Context Protocol (MCP)** reasoning, attaches your PDF resume, and submits applications automatically while sending real-time receipts to your **Discord channel**.\n---\n## Table of Contents\n- [Key Capabilities](#key-capabilities)\n- [Architecture & Flow](#architecture--flow)\n- [Supported Platforms](#supported-platforms)\n- [Prerequisites](#prerequisites)\n- [Quick Start: Local Setup](#quick-start-local-setup)\n- [Candidate Customization](#cand",
-    "key_technologies": []
-  },
-  {
-    "name": "auto-browser",
-    "full_name": "talpadeavi03/auto-browser",
-    "description": "Anti-Detect Job RPA Suite & MCP Server for Naukri and LinkedIn",
-    "html_url": "https://github.com/talpadeavi03/auto-browser",
-    "stars": 1,
-    "language": "Python",
-    "topics": [],
-    "readme_summary": "# \ud83d\ude80 Auto-Browser 2.0 & Aether CareerOS\n### Autonomous Multi-Platform Recruitment Operating System \u2022 100% Free Cloud Architecture \u2022 Powered by FastMCP & SLM Engine v2\n[![CI/CD 24/7 Cloud Automation](https://github.com/talpadeavi03/auto-browser/actions/workflows/job-automation.yml/badge.svg?branch=2.0)](https://github.com/talpadeavi03/auto-browser/actions)\n[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)\n[![Playwright Stealth](https://img.shields.io/badge/Browser-Playwright%20Stealth-2EAD33.svg?logo=playwright&logoColor=white)](https://playwright.dev/)\n[![Compute Cost](https://img.shields.io/badge/Cloud%20Compute-%240.00%20(100%25%20Free)-success.svg)](#-zero-cost-free-cloud-infrastructure)\n[![Protocol](https://img.shields.io/badge/Protocol-FastMCP%20JSON--RPC-00C7B7.svg)](#-fastmcp-server-architecture)\n[![Dataset](https://img.shields.io/badge/Continuous%20Dataset-386%2B%20Verified%20Q%26A-orange.svg)](#-continuous-mlops--slm-flywheel)\n[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/talpadeavi03/auto-browser/blob/2.0/notebooks/train_colab.ipynb)\n**Auto-Browser 2.0** is an enterprise-grade autonomous recruitment operating system running **100% in the cloud on free-tier infrastructure ($0.00 compute spend)**. It discovers jobs across 9 platforms, monitors incoming recruiter emails via Gmail, analyzes requirements using semantic cross-enco",
     "key_technologies": []
   },
   {
